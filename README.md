@@ -2,6 +2,10 @@
 
 <img src="hero.svg?v=2" alt="Aryan Sonkar — frontend developer, animated hero with a looping anime clip" width="100%" />
 
+<a href="https://www.instagram.com/aryan.aws"><img src="badge-instagram.svg?v=1" alt="Instagram — @aryan.aws" height="44" /></a>
+&nbsp;&nbsp;
+<a href="https://linktr.ee/aryan.aws"><img src="badge-linktree.svg?v=1" alt="Linktree — /aryan.aws" height="44" /></a>
+
 </div>
 
 <img src="about-life.svg?v=1" alt="What I build, and what I do off the clock" width="100%" />
