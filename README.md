@@ -21,13 +21,15 @@
 | Project | What it is | Built with |
 | :-- | :-- | :-- |
 | **[CampusConnect](https://github.com/Aryannn023/CampusConnect)** | A college web app with WhatsApp-style groups, notices, attendance, marks and a Gemini-powered AI assistant. | Web app · Gemini API |
-| **[Aryannn023](https://github.com/Aryannn023/Aryannn023)** | This profile — animated SVGs, a walking pixel trainer and a trainer card that rebuilds itself nightly. | SVG · CSS · SMIL |
+| **[Aryannn023](https://github.com/Aryannn023/Aryannn023)** | This profile — animated SVGs, a walking pixel trainer, a Pokemon team and a trainer card that rebuilds itself nightly. | SVG · CSS · SMIL |
 
 <img src="sprite-walk.svg?v=1" alt="A pixel trainer walking across the page" width="100%" />
 
 <img src="profile-3d-contrib/profile-night-green.svg?v=1" alt="My contributions as a 3D night-view city, rebuilt every day" width="100%" />
 
 <img src="trainer-card.svg?v=1" alt="Trainer card with live GitHub stats and a trainer level" width="100%" />
+
+<img src="team.svg?v=1" alt="My team: Pikachu, Bulbasaur, Charmander and Squirtle" width="100%" />
 
 <img src="starters.svg?v=1" alt="Choose your starter: CampusConnect, this profile, or Instagram" width="100%" />
 
