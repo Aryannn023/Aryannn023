@@ -19,11 +19,11 @@
 
 <img src="profile-3d-contrib/profile-night-green.svg?v=1" alt="My contributions as a 3D night-view city, rebuilt every day" width="100%" />
 
-<img src="connect.svg?v=1" alt="Let's build something — links to GitHub and CampusConnect" width="100%" />
+<img src="connect.svg?v=2" alt="Find me — GitHub, Instagram, Linktree and CampusConnect" width="100%" />
 
 <div align="center">
 
-**[GitHub](https://github.com/Aryannn023)** &nbsp;·&nbsp; **[CampusConnect](https://github.com/Aryannn023/CampusConnect)**
+**[GitHub](https://github.com/Aryannn023)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/aryan.aws)** &nbsp;·&nbsp; **[Linktree](https://linktr.ee/aryan.aws)** &nbsp;·&nbsp; **[CampusConnect](https://github.com/Aryannn023/CampusConnect)**
 
 <sub>Built with SVG, CSS and SMIL — no JavaScript, no libraries, nothing loaded from the network.</sub>
 
