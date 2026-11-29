@@ -1,0 +1,46 @@
+name: Profile extras
+
+# Rebuilds the trainer card from live GitHub stats (and rolls the shiny chance),
+# refreshes the walking sprite / starter / skill panels, and adds the hero
+# typewriter once. Runs nightly at 07:30 IST, or on demand.
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-extras
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate panels
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/extras.py --ci --out .
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add trainer-card.svg sprite-walk.svg starters.svg skills.svg hero.svg
+          if git diff --staged --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "chore: rebuild trainer card and extras"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          echo "push failed" >&2
+          exit 1
