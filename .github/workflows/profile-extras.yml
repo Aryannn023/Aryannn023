@@ -1,8 +1,9 @@
 name: Profile extras
 
 # Rebuilds the trainer card from live GitHub stats (and rolls the shiny chance),
-# refreshes the walking sprite / starter / skill panels, and adds the hero
-# typewriter once. Runs nightly at 07:30 IST, or on demand.
+# refreshes the walking sprite / starter / skill panels, rebuilds the Pokemon
+# team from official artwork, and adds the hero typewriter once.
+# Runs nightly at 07:30 IST, or on demand.
 
 on:
   schedule:
@@ -22,21 +23,26 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Install Pillow
+        run: python3 -m pip install --quiet --user pillow
+
       - name: Generate panels
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/extras.py --ci --out .
+        run: |
+          python3 .github/scripts/extras.py --ci --out .
+          python3 .github/scripts/team_build.py
 
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add trainer-card.svg sprite-walk.svg starters.svg skills.svg hero.svg
+          git add trainer-card.svg sprite-walk.svg starters.svg skills.svg team.svg hero.svg
           if git diff --staged --quiet; then
             echo "nothing to commit"
             exit 0
           fi
-          git commit -m "chore: rebuild trainer card and extras"
+          git commit -m "chore: rebuild trainer card, team and extras"
           for i in 1 2 3; do
             git pull --rebase --autostash origin main || true
             if git push origin HEAD:main; then exit 0; fi
