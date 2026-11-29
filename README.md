@@ -29,7 +29,7 @@
 
 <img src="trainer-card.svg?v=1" alt="Trainer card with live GitHub stats and a trainer level" width="100%" />
 
-<img src="team.svg?v=1" alt="My team: Pikachu, Bulbasaur, Charmander and Squirtle" width="100%" />
+<img src="team.svg?v=2" alt="My team: Pikachu, Venusaur, Charizard and Blastoise" width="100%" />
 
 <img src="starters.svg?v=1" alt="Choose your starter: CampusConnect, this profile, or Instagram" width="100%" />
 
