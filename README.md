@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="hero.svg?v=2" alt="Aryan Sonkar — frontend developer, animated hero with a looping anime clip" width="100%" />
+<img src="hero.svg?v=3" alt="Aryan Sonkar — frontend developer, animated hero with a looping anime clip" width="100%" />
 
 <a href="https://www.instagram.com/aryan.aws"><img src="badge-instagram.svg?v=1" alt="Instagram — @aryan.aws" height="44" /></a>
 &nbsp;&nbsp;
@@ -12,6 +12,8 @@
 
 <img src="stack.svg?v=1" alt="Tech toolkit: React, Next.js, TypeScript, JavaScript, Tailwind, Node.js, Python, Gemini API" width="100%" />
 
+<img src="skills.svg?v=1" alt="Skill meters: frontend, UI and motion, AI APIs, Python, backend" width="100%" />
+
 <img src="id-dashboard.svg?v=2" alt="ID badge with an animated anime portrait, plus dashboard: repos, technologies, projects, build focus" width="100%" />
 
 ## Projects
@@ -19,9 +21,15 @@
 | Project | What it is | Built with |
 | :-- | :-- | :-- |
 | **[CampusConnect](https://github.com/Aryannn023/CampusConnect)** | A college web app with WhatsApp-style groups, notices, attendance, marks and a Gemini-powered AI assistant. | Web app · Gemini API |
-| **[Aryannn023](https://github.com/Aryannn023/Aryannn023)** | This profile — five self-contained animated SVGs, zero JavaScript. | SVG · CSS · SMIL |
+| **[Aryannn023](https://github.com/Aryannn023/Aryannn023)** | This profile — animated SVGs, a walking pixel trainer and a trainer card that rebuilds itself nightly. | SVG · CSS · SMIL |
+
+<img src="sprite-walk.svg?v=1" alt="A pixel trainer walking across the page" width="100%" />
 
 <img src="profile-3d-contrib/profile-night-green.svg?v=1" alt="My contributions as a 3D night-view city, rebuilt every day" width="100%" />
+
+<img src="trainer-card.svg?v=1" alt="Trainer card with live GitHub stats and a trainer level" width="100%" />
+
+<img src="starters.svg?v=1" alt="Choose your starter: CampusConnect, this profile, or Instagram" width="100%" />
 
 <img src="connect.svg?v=2" alt="Find me — GitHub, Instagram, Linktree and CampusConnect" width="100%" />
 
