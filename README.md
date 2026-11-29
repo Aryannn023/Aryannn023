@@ -1,16 +1,30 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Aryannn023/Aryannn023** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="hero.svg?v=2" alt="Aryan Sonkar — frontend developer, animated hero with a looping anime clip" width="100%" />
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="about-life.svg?v=1" alt="What I build, and what I do off the clock" width="100%" />
+
+<img src="stack.svg?v=1" alt="Tech toolkit: React, Next.js, TypeScript, JavaScript, Tailwind, Node.js, Python, Gemini API" width="100%" />
+
+<img src="id-dashboard.svg?v=2" alt="ID badge with an animated anime portrait, plus dashboard: repos, technologies, projects, build focus" width="100%" />
+
+## Projects
+
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| **[CampusConnect](https://github.com/Aryannn023/CampusConnect)** | A college web app with WhatsApp-style groups, notices, attendance, marks and a Gemini-powered AI assistant. | Web app · Gemini API |
+| **[Aryannn023](https://github.com/Aryannn023/Aryannn023)** | This profile — five self-contained animated SVGs, zero JavaScript. | SVG · CSS · SMIL |
+
+<img src="profile-3d-contrib/profile-night-green.svg?v=1" alt="My contributions as a 3D night-view city, rebuilt every day" width="100%" />
+
+<img src="connect.svg?v=1" alt="Let's build something — links to GitHub and CampusConnect" width="100%" />
+
+<div align="center">
+
+**[GitHub](https://github.com/Aryannn023)** &nbsp;·&nbsp; **[CampusConnect](https://github.com/Aryannn023/CampusConnect)**
+
+<sub>Built with SVG, CSS and SMIL — no JavaScript, no libraries, nothing loaded from the network.</sub>
+
+</div>
